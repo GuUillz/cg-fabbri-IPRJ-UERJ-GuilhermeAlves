@@ -133,7 +133,7 @@ Esta perda de pontos sera cumulativa. Os sorteados, caso tenham feito, iniciam o
 dia com 1 ponto a mais de atividade.
 
 
-### Tarefa 0: contas, referente à Aula 0: qua18nov26
+### Tarefa 1: contas, referente à Aula 1: qua18nov26
 
 - Obrigatório finalizar até 17h da véspera da próxima aula.
 
@@ -142,11 +142,11 @@ dia com 1 ponto a mais de atividade.
 Fazer tanto para o computador usado no LAB,
 como para seu computador pessoal, caso sejam diferentes:
 
-0.1) criar uma conta github até a mesma data, caso ainda não tenha
-0.2) fazer fork do repositorio da disciplina (link no inicio deste arquivo)
-0.3) adicionar arquivo hello.cpp manualmente
-0.4) submeter a mudanca para seu github pessoal
-0.5) realizar um pull request para o hello.cpp apenas a titulo de exeercicio
+1.1) criar uma conta github até a mesma data, caso ainda não tenha
+1.2) fazer fork do repositorio da disciplina (link no inicio deste arquivo)
+1.3) adicionar arquivo hello.cpp manualmente
+1.4) submeter a mudanca para seu github pessoal
+1.5) realizar um pull request para o hello.cpp apenas a titulo de exeercicio
 
 Teoria: Estudar pipeline geral
 - Saber: O que é um shader
@@ -168,14 +168,14 @@ Teoria: Estudar pipeline geral
 - Foi dada a teoria inicial conforme acima
 - Criterio de avaliacao foi discutido
 
-### Tarefa 1: vulkan, referente à Aula 1: qua25nov26
+### Tarefa 2: vulkan, referente à Aula 2: qua25nov26
 
 #### Plano
 
-1.0) git pull no repo da disciplina
-1.1) Instalar Vulkan SDK
-1.2) Testar Vulkan SDK rodando vkcube
-1.3) Compilar hello
+2.0) git pull no repo da disciplina
+2.1) Instalar Vulkan SDK
+2.2) Testar Vulkan SDK rodando vkcube
+2.3) Compilar hello
 
 Teoria
 - Pipeline lógico padrão baseado em triângulos (foi passada a base referencia AMD e uma ideia de como mapeia para outras marcas)
@@ -221,18 +221,20 @@ Teoria
     - se estiver fora do ar, usar web archive
 - Pre-assistir ao video da AMD acima
 
-### Tarefa 2, referente à Aula 2: prevista para sex27nov26
+### Tarefa 3, referente à Aula 3: sex27nov26
 #### Plano
-- Objetivo: uso da IA/LLM
+- Objetivo: uso da IA/LLM e primeiro shader
 
-
-2.0) Certificar-se que . ~/.vulkan/versao/setup*sh esta no ~/.bash_profile
-2.1) Certificar-se que vkcube e hello realmente estao rodando
-2.2) Clicar em Watch no repositorio no Github.com para saber atualizacoes
-2.3) Conta de estudante do google gemini ou IA de sua preferencia.
-2.4) Testar/Instalar o agy (Google Antigravity) na sua máquina pessoal, que foi o
+3.0) Certificar-se que . ~/.vulkan/versao/setup*sh esta no ~/.bash_profile
+3.1) Certificar-se que vkcube e hello realmente estao rodando
+3.2) Clicar em Watch no repositorio no Github.com para saber atualizacoes
+3.3) Conta de estudante do google gemini ou IA de sua preferencia.
+3.4) Testar/Instalar o agy (Google Antigravity) na sua máquina pessoal, que foi o
 assistente de programação eleito/justificado em aula.
-
+3.5) Solicite ao LLM/IA para escrever um programa hello-sum.cpp em Vulkan que
+     soma usando a GPU o valor 2.0 a todos os valores de um buffer de 4 floats
+     declarado na CPU. Reporte o tipo de shader proposto pela IA.
+`
 Teoria
 - Continuacao de lousa acerca dos slides e video da AMD: "All the pipelines - journey
   through the GPU" - Lou Kramer, AMD (youtube)
@@ -242,6 +244,20 @@ Teoria
         - Exemplo: waves vs warps
 
 #### Diario de aula
+
+- Os alunos conseguiram instalar Google Antigravity nos computadores do LAB
+- Foram usadas contas @gmail e o tier gratuito foi o suficiente para as tarefas
+  do lab
+- A maioria dos alunos geraram um shader em GLSL e para alguns a IA/AGY/Gemini
+  gerou um bytecode SPIR-V
+- 1a passada no video da AMD acima.
+
+### Tarefa 4, referente à Aula 4: sex27nov26
+
+
+Teoria
+- Detalhamento de arquitetura de GPU e pipeliene grafico (material do professor,
+  etalhando apresentacao da AMD). Cai na P1.
 
 
 
