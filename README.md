@@ -260,7 +260,26 @@ Teoria
   etalhando apresentacao da AMD). Cai na P1.
 
 
-### Tarefa 5, referente à Aula 5: qua02dez26
+### Tarefa 5, referente à Aula 5: qua02dez26  "Hello Specs"
+
+Objetivos
+- Aprofundamento do hardware da GPU
+- Como acessar metricas do hardware a partir do vulkan
+- Compreender a sua GPU e CPU
+- Continuar a se familiarizar com programacao exploratoria com IA/LLM
+
+5.1) Atualizar repositorio da disciplina:  git pull
+5.2) Logar na IA/LLM
+5.3) Pesquisar informacoes sobre GPU e CPU via Gogole e/ou IA
+    - Colocar o resultado no arquivo SPECS.md
+    - Garantir que as metricas passadas em aula todas sejam contempladas
+
+5.4) Programa hello-specs.cpp em vulkan para recuperar essas metricas
+
+
+#### Diario de aula
+- Os alunos consguiram fazer o programa
+- Houve alguma dificuldade em obter o Gb/s da VRAM ou RAM
 
 ### Tarefa 6, referente à Aula 6: sex04dez26 "Hello Triangle"
 
@@ -285,7 +304,7 @@ atras do triangulo
 
 
 Teoria
-- Foi passada continuacao da aula de hardware.
+- Foi passada continuacao da aula de hardware. XXX
           
 #### Diario de aula
 - Todos os alunos conseguiram
