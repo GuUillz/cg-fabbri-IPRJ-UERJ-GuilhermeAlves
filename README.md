@@ -260,6 +260,67 @@ Teoria
   etalhando apresentacao da AMD). Cai na P1.
 
 
+### Tarefa 5, referente à Aula 5: qua02dez26
+
+### Tarefa 6, referente à Aula 6: sex04dez26 "Hello Triangle"
+
+Objetivos:
+- Mostrar algo na tela
+- Diferenciar objetos 2D (superficies) de 1D (curvas)
+- Posicionar objetos na frente ou atras de forma exploratoria usando IA/LLM
+- Organizar prompts LLMs em hierarquia de AGENTS.md
+    - Por exemplo, deixar registrados que queremos vulkan 1.4 ou mais recente
+
+6.1) Atualizar repositorio e logar no agente de IA/LLM
+6.2) Objetivo: escrever programa hello-triangle.cpp na pasta vk/basics
+6.2.1) Resultado: renderiza um triangulo na tela com Vulkan
+6.2.2) Resultado: tambem renderizar a primeira letra do seu nome ao lado e
+atras do triangulo
+6.2.3) Tornar o triangulo transparente para aparecer a letra toda
+    OBS: 
+        - Opacidade do triagulo deve ser 97% obtendo-se uma linha tenue da parte
+        da letra por tras
+        - A letra deve ser rederizada no estilo wireframe e *sem area* (apenas
+          vertices e arestas). Sem prenchimento.
+
+
+Teoria
+- Foi passada continuacao da aula de hardware.
+          
+#### Diario de aula
+- Todos os alunos conseguiram
+- Definimos que provavelmente a melhor toolkit pra GUI seria SDL3
+- Dentre outros, hello triangle com vulkan 1.4 e SDL3 ficou aprox 200 linhas,
+mas mais adiante faremos um levantamento.
+
+### Tarefa 7, referente à Aula 7: qua09dez26
+
+#### Plano
+
+Objetivos: 
+- Aprender sobre view-adaptive rendering
+- Aprender basico de tecnicas de calculo de oclusao por z-buffer
+- Aprender sobre curvas e superficies
+- Aprimorar programacao exploratoria com LLMs
+
+
+
+Teoria
+- Foi passado o conteudo da P1 em detalhes
+- Nao houve teoria hoje
+    
+    
+#### Diario de aula
+- Os alunos conseguiram em sua grande maioria terminar todos os itens,
+  aparentemente corretamente
+- Para casa: alunos ficarma de enviar pull request com o trabalho das aulas ate
+  o momento, antes da proxima aula
+- LLM utilizada em geral foi Gemini com CLI Antigravity. Apesar de rapido, as
+  contas gratuitas ficam exauridas no final da aula. Alunos criaram multiplas
+  contas. Outros alunos recomendaram o Codex da OpenAI como muito parecido com
+  antigravity e no momento oferecendo uma quota mais generosa nas contas
+  gratuitas
+
 
 ## TODO
 - abrir ticket de suporte IPRJ (alunos tambem devem): https://atendimento.iprj.uerj.br
