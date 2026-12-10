@@ -355,9 +355,14 @@ todas atividades ate o momento
     - Habilite zoom infinito na direcao do mouse
     - Garanta que ao dar zoom, a curva vertice central da letra V nunca fica
       visivelmente poligonal
-6.3) Oclusao
-
-
+6.3) hello-occlusion.cpp: oclusao com e sem Z-buffer
+    - Escolha um vertice de uma ponta da letra V. Chame esse vertice de A
+    - Cada vez que girar ou zoom em tempo real:
+        - Imprimir na tela se A aparece na frente, atras ou fora da projecao do triangulo
+6.3.1) Versao 1: sem z-Buffer
+6.3.2) Versao 2: com z-Buffer
+        - solicitar ao LLM/IA que evidencie a secao de codigo que usa o z-buffer
+        
 Teoria
 - Foi passado o conteudo da P1 em detalhes. As questoes serao dividas em:
     40% Hardware da GPU
@@ -374,11 +379,10 @@ Teoria
 - Nao houve mais teoria nesse dia. A proxima aula sera basicamente teorica voltada ao
   Vulkan e P1.
 
-    
 #### Diario de aula
 - Os alunos conseguiram em sua grande maioria terminar todos os itens,
   aparentemente corretamente
-- Para casa: alunos ficarma de enviar pull request com o trabalho das aulas ate
+- Para casa: alunos ficaram de enviar pull request com o trabalho das aulas ate
   o momento, antes da proxima aula
 - LLM utilizada em geral foi Gemini com CLI Antigravity. Apesar de rapido, as
   contas gratuitas ficam exauridas no final da aula. Alunos criaram multiplas
@@ -392,10 +396,26 @@ Teoria
     - Ler o site  "The Vulkan Kitchen: A Visual Tour of the Graphics Pipeline"
       https://fremaconsulting.ch/blog/vulkan
 - Enviar pull request para professor das atividades anteriores
-    - O nao cumprimento deste item acarretara na perda na nota equivalente a 1
+    - O nao cumprimento deste item acarretara' na perda na nota equivalente a 1
       dia de atividades
 - Fazer tutorial oficial do Vulkan e entendimento do seus codigos ate o momento
 
+### Tarefa e Aula 7 sex11dez26 (Under construction): teoria de vulkan, entendimento de codigo
+7.1) Todo aluno deve ter enviado pull-request com as tarefas anteriores.
+Caso ainda nao tiver sido feito, sera descontado pontuacao equivalente a 1 aula
+7.2) Sera feito um questionario sobre conceitos basicos de Vulkan de acordo com
+"Vulkan Kitchen", valendo nota de 1 atividade.
+7.3) Sera dado bonus de +1 atividade aos alunos que ja leram sobre tutorial de
+vulkan e acertarem pergunta feita pelo professor.
+7.4) Incorporar o repositorio do professor que integrou as solucoes ate o
+momento com codigo definitivo
+7.5) Assinar o repositorio oficial da disciplina no github (Watch)
+
+Teoria
+- Sera dada teoria sobe vulkan, explicando os codigos vistos ate o momento
+
+OBS: 
+    - aula under construction
 
 ## TODO
 - abrir ticket de suporte IPRJ (alunos tambem devem): https://atendimento.iprj.uerj.br
