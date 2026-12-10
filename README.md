@@ -236,10 +236,11 @@ assistente de programação eleito/justificado em aula.
      declarado na CPU. Reporte o tipo de shader proposto pela IA.
 
 Teoria
-- Continuar a assitir ao video da AMD/Lou Kramer (ver acima) por conta propria `
+- Continuar a assitir ao video da AMD/Lou Kramer "All the pipelines - journey
+  through the GPU" - Lou Kramer, AMD (youtube)por conta propria. 
 - Professor contextualizou ao final da aula e complementou dizendo com o cores
   de raytracing sao usados (nao cobertos no video, complementado nas proximas
-  aulas)
+  aulas). O video da AMD cobre apenas o basico.
 
 #### Diario de aula
 
@@ -251,19 +252,25 @@ Teoria
 
 ### Tarefa e Aula 4 qua02dez26: Hello Specs & hardware GPU 3
 
+#### Plano
 Objetivos
 - Aprofundamento do hardware da GPU
 - Como acessar metricas do hardware a partir do vulkan
 - Compreender a sua GPU e CPU
 - Continuar a se familiarizar com programacao exploratoria com IA/LLM
 
-    4.1) Atualizar repositorio da disciplina:  git pull
-    4.2) Logar na IA/LLM
-    4.3) Pesquisar informacoes sobre GPU e CPU via Gogole e/ou IA
-        - Colocar o resultado no arquivo SPECS.md
-        - Garantir que as metricas passadas em aula todas sejam contempladas
-    
-    4.4) Programa hello-specs.cpp em vulkan para recuperar essas metricas
+4.1) Atualizar repositorio da disciplina:  git pull
+4.2) Logar na IA/LLM
+4.3) Pesquisar informacoes sobre GPU e CPU via Gogole e/ou IA
+    - Integrar o resultado no arquivo SPECS.md
+    - Garantir que as metricas passadas em aula todas sejam contempladas
+4.4) Programa hello-specs.cpp em vulkan para recuperar essas metricas
+    Em especial, sobre a GPU:
+        - Quantidade (GB) e velocidade (Gbps) da VRAM
+        - Quantidade total de unidades SIMD
+        - Quantidade total de ALU's de ponto flutuante (SIMD LANES)
+        - Velocidade de clock da GPU (GHz)
+        - Potencia maxima da GPU (Watts)
     
 Teoria
 - Continuacao de lousa acerca dos slides e video da AMD: "All the pipelines - journey
@@ -277,13 +284,11 @@ Teoria
         - Esconder latencia
         - Banco de registradores
         - Dimensoes do hardware
-- Importante: Detalhamento de arquitetura de GPU e pipeliene grafico (material
-  do professor, etalhando apresentacao da AMD). Cai na P1.
-    - Conclusao geral: quebra de trabalhos em workgroups, sub-groups, waves/warps, SM's, DCU's
 
 #### Diario de aula
 - Os alunos consguiram fazer o programa
-- Houve alguma dificuldade em obter o Gb/s da VRAM ou RAM
+- Houve alguma dificuldade em obter o Gb/s da VRAM ou RAM, e confusao da GHz da
+  GPU (core) vs VRAM.
 
 ### Tarefa e Aula 5 sex04dez26: Hello Triangle + letra 1D
 
@@ -307,15 +312,28 @@ atras do triangulo
           vertices e arestas). Sem prenchimento.
 
 Teoria
-- Foi passada continuacao da aula de hardware. XXX
+- Continuacao de detalhes de hardware da GPU
+    - Menor detalhes sobre SIMD (ja dado na aula passada), maior detalhamento
+    das threads de GPU, workgroups/groups/thread blocks, subggroups vs tamanho
+    - Complementacao do basico com unidades de arrays sistolicos: TPUs / tensor cores /
+      aceleradores de IA / NPU's / Deep learning accelerators / vulkan compute
+      matrices
+- Importante: Detalhamento de arquitetura de GPU e pipeliene grafico (material
+  do professor, detalhando grandemente a apresentacao da AMD e usando termos da
+  industria). Cai na P1.
+    - Conclusao geral: quebra de trabalhos em workgroups, sub-groups, waves/warps, SM's, DCU's,
+    - Termos que caem na prova: Termos gerais, termos especificos da NVidia, AMD e Vulkan.
+    Nao caem termos da Intel nem da Apple, apesar de terem sido cobertos em aula
+    por motivos didaticos e completude.
           
 #### Diario de aula
 - Todos os alunos conseguiram
 - Definimos que provavelmente a melhor toolkit pra GUI seria SDL3
 - Dentre outros, hello triangle com vulkan 1.4 e SDL3 ficou aprox 200 linhas,
 mas mais adiante faremos um levantamento.
+- Foi detalhado o que cai na prova 1 sobre hardware (ver secao Teoria acima) 
 
-### Tarefa e Aula 6 qua09dez26: hello nurbs e occlusao com e sem z-buffer
+### Tarefa e Aula 6 qua09dez26: hello NURBS e occlusao com e sem z-buffer
 
 #### Plano
 
@@ -323,14 +341,39 @@ Objetivos:
 - Aprender sobre view-adaptive rendering
 - Aprender basico de tecnicas de calculo de oclusao por z-buffer
 - Aprender sobre curvas e superficies
+- Adicionar interatividade de manipulacao 3D
 - Aprimorar programacao exploratoria com LLMs
 
+6.1) Atualizar repo e garantir que foi feito pull request com resultado de
+todas atividades ate o momento
+6.2) hello-nurbs.cpp : view-adaptive rendering de curvas
+6.2.1) Inicializar hello-nurbs.cpp com copia do hell-triangle.cpp
+6.2.2) Adicione a letra V ao lado da sua, usando apenas 3 vertices e 2 arestas
+6.2.3) Transforme as letras em curvas (splines). Deixe a IA escolher o tipo de spline
+6.2.4) Renderizacao adaptativa
+    - Habilite rotacao e zoom na sua GUI
+    - Habilite zoom infinito na direcao do mouse
+    - Garanta que ao dar zoom, a curva vertice central da letra V nunca fica
+      visivelmente poligonal
+6.3) Oclusao
 
 
 Teoria
-- Foi passado o conteudo da P1 em detalhes
-- Nao houve teoria hoje
+- Foi passado o conteudo da P1 em detalhes. As questoes serao dividas em:
+    40% Hardware da GPU
+        - Video AMD
+        - Aula / lousa do professor com detalhamentos
+    20% Visao geral sobre vulkan
+        - Site animado "The Vulkan Kitchen: A Visual Tour of the Graphics Pipeline" 
+        https://fremaconsulting.ch/blog/vulkan (a ser detalhado na proxima aula)
+        - Video Vulkan Explained: A High-Level Overview https://youtu.be/iMVlz5ZAFy8
+    20% Tutorial oficial do Vulkan https://docs.vulkan.org/tutorial/latest/
+    20% Entendimento das aulas praticas (tarefas) ate sex11dez26.  Explicar
+        codigo gerado nas atividades/tarefas.
     
+- Nao houve mais teoria nesse dia. A proxima aula sera basicamente teorica voltada ao
+  Vulkan e P1.
+
     
 #### Diario de aula
 - Os alunos conseguiram em sua grande maioria terminar todos os itens,
@@ -342,6 +385,16 @@ Teoria
   contas. Outros alunos recomendaram o Codex da OpenAI como muito parecido com
   antigravity e no momento oferecendo uma quota mais generosa nas contas
   gratuitas
+
+#### Para a proxima aula
+- Valendo 1 atividade diaria: Estudar visao geral sobre vulkan (sera feita uma
+  questao)
+    - Ler o site  "The Vulkan Kitchen: A Visual Tour of the Graphics Pipeline"
+      https://fremaconsulting.ch/blog/vulkan
+- Enviar pull request para professor das atividades anteriores
+    - O nao cumprimento deste item acarretara na perda na nota equivalente a 1
+      dia de atividades
+- Fazer tutorial oficial do Vulkan e entendimento do seus codigos ate o momento
 
 
 ## TODO
