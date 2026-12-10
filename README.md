@@ -221,7 +221,7 @@ Teoria
     - se estiver fora do ar, usar web archive
 - Pre-assistir ao video da AMD acima
 
-### Tarefa e Aula 3 sex27nov26: primeiro shader & hardware GPU 2
+### Tarefa e Aula 3 sex27nov26: primeiro shader
 #### Plano
 - Objetivo: uso da IA/LLM e primeiro shader
 
@@ -234,19 +234,12 @@ assistente de programação eleito/justificado em aula.
 3.5) Solicite ao LLM/IA para escrever um programa hello-sum.cpp em Vulkan que
      soma usando a GPU o valor 2.0 a todos os valores de um buffer de 4 floats
      declarado na CPU. Reporte o tipo de shader proposto pela IA.
-`
+
 Teoria
-- Continuacao de lousa acerca dos slides e video da AMD: "All the pipelines - journey
-  through the GPU" - Lou Kramer, AMD (youtube)
-    - Retomando na parte de hardware
-    - Conectando com o pipeline logico padrao
-    - Traducao dos termos para Nvidia e Intel graphics
-        - Exemplo: waves vs warps
-    - SIMT: 
-        - Banco de SIMDs
-        - Esconder latencia
-        - Banco de registradores
-        - Dimensoes do hardware
+- Continuar a assitir ao video da AMD/Lou Kramer (ver acima) por conta propria `
+- Professor contextualizou ao final da aula e complementou dizendo com o cores
+  de raytracing sao usados (nao cobertos no video, complementado nas proximas
+  aulas)
 
 #### Diario de aula
 
@@ -255,9 +248,6 @@ Teoria
   do lab
 - A maioria dos alunos geraram um shader em GLSL e para alguns a IA/AGY/Gemini
   gerou um bytecode SPIR-V
-- 1a passada no video da AMD acima.
-
-- XXX
 
 ### Tarefa e Aula 4 qua02dez26: Hello Specs & hardware GPU 3
 
@@ -276,6 +266,17 @@ Objetivos
     4.4) Programa hello-specs.cpp em vulkan para recuperar essas metricas
     
 Teoria
+- Continuacao de lousa acerca dos slides e video da AMD: "All the pipelines - journey
+  through the GPU" - Lou Kramer, AMD (youtube)
+    - Retomando na parte de hardware
+    - Conectando com o pipeline logico padrao
+    - Traducao dos termos para Nvidia e Intel graphics
+        - Exemplo: waves vs warps
+    - SIMT: 
+        - Banco de SIMDs
+        - Esconder latencia
+        - Banco de registradores
+        - Dimensoes do hardware
 - Importante: Detalhamento de arquitetura de GPU e pipeliene grafico (material
   do professor, etalhando apresentacao da AMD). Cai na P1.
     - Conclusao geral: quebra de trabalhos em workgroups, sub-groups, waves/warps, SM's, DCU's
