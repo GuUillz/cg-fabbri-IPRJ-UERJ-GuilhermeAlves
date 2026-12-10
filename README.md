@@ -259,7 +259,7 @@ Teoria
 
 - XXX
 
-### Tarefa e Aula 4: qua02dez26: Hello Specs & hardware GPU 3
+### Tarefa e Aula 4 qua02dez26: Hello Specs & hardware GPU 3
 
 Objetivos
 - Aprofundamento do hardware da GPU
@@ -284,7 +284,7 @@ Teoria
 - Os alunos consguiram fazer o programa
 - Houve alguma dificuldade em obter o Gb/s da VRAM ou RAM
 
-### Tarefa 5, referente à Aula 5: sex04dez26 "Hello Triangle"
+### Tarefa e Aula 5 sex04dez26: Hello Triangle + letra 1D
 
 Objetivos:
 - Mostrar algo na tela
@@ -314,7 +314,7 @@ Teoria
 - Dentre outros, hello triangle com vulkan 1.4 e SDL3 ficou aprox 200 linhas,
 mas mais adiante faremos um levantamento.
 
-### Tarefa 6, referente à Aula 6: qua09dez26 "hello nurbs e occlusao"
+### Tarefa e Aula 6 qua09dez26: hello nurbs e occlusao com e sem z-buffer
 
 #### Plano
 
