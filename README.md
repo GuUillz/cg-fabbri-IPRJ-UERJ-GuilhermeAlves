@@ -133,7 +133,7 @@ Esta perda de pontos sera cumulativa. Os sorteados, caso tenham feito, iniciam o
 dia com 1 ponto a mais de atividade.
 
 
-### Tarefa 1: contas, referente à Aula 1: qua18nov26
+### Tarefa e Aula 1 qua18nov26: contas, repo git, intro ao pipeline grafico
 
 - Obrigatório finalizar até 17h da véspera da próxima aula.
 
@@ -168,7 +168,7 @@ Teoria: Estudar pipeline geral
 - Foi dada a teoria inicial conforme acima
 - Criterio de avaliacao foi discutido
 
-### Tarefa 2: vulkan, referente à Aula 2: qua25nov26
+### Tarefa e Aula 2 qua25nov26: hello Vulkan CLI & hardware GPU 1
 
 #### Plano
 
@@ -221,7 +221,7 @@ Teoria
     - se estiver fora do ar, usar web archive
 - Pre-assistir ao video da AMD acima
 
-### Tarefa 3, referente à Aula 3: sex27nov26
+### Tarefa e Aula 3 sex27nov26: primeiro shader & hardware GPU 2
 #### Plano
 - Objetivo: uso da IA/LLM e primeiro shader
 
@@ -242,6 +242,11 @@ Teoria
     - Conectando com o pipeline logico padrao
     - Traducao dos termos para Nvidia e Intel graphics
         - Exemplo: waves vs warps
+    - SIMT: 
+        - Banco de SIMDs
+        - Esconder latencia
+        - Banco de registradores
+        - Dimensoes do hardware
 
 #### Diario de aula
 
@@ -252,15 +257,9 @@ Teoria
   gerou um bytecode SPIR-V
 - 1a passada no video da AMD acima.
 
-### Tarefa 4, referente à Aula 4: sex27nov26
+- XXX
 
-
-Teoria
-- Detalhamento de arquitetura de GPU e pipeliene grafico (material do professor,
-  etalhando apresentacao da AMD). Cai na P1.
-
-
-### Tarefa 5, referente à Aula 5: qua02dez26  "Hello Specs"
+### Tarefa e Aula 4: qua02dez26: Hello Specs & hardware GPU 3
 
 Objetivos
 - Aprofundamento do hardware da GPU
@@ -268,20 +267,24 @@ Objetivos
 - Compreender a sua GPU e CPU
 - Continuar a se familiarizar com programacao exploratoria com IA/LLM
 
-5.1) Atualizar repositorio da disciplina:  git pull
-5.2) Logar na IA/LLM
-5.3) Pesquisar informacoes sobre GPU e CPU via Gogole e/ou IA
-    - Colocar o resultado no arquivo SPECS.md
-    - Garantir que as metricas passadas em aula todas sejam contempladas
-
-5.4) Programa hello-specs.cpp em vulkan para recuperar essas metricas
-
+    4.1) Atualizar repositorio da disciplina:  git pull
+    4.2) Logar na IA/LLM
+    4.3) Pesquisar informacoes sobre GPU e CPU via Gogole e/ou IA
+        - Colocar o resultado no arquivo SPECS.md
+        - Garantir que as metricas passadas em aula todas sejam contempladas
+    
+    4.4) Programa hello-specs.cpp em vulkan para recuperar essas metricas
+    
+Teoria
+- Importante: Detalhamento de arquitetura de GPU e pipeliene grafico (material
+  do professor, etalhando apresentacao da AMD). Cai na P1.
+    - Conclusao geral: quebra de trabalhos em workgroups, sub-groups, waves/warps, SM's, DCU's
 
 #### Diario de aula
 - Os alunos consguiram fazer o programa
 - Houve alguma dificuldade em obter o Gb/s da VRAM ou RAM
 
-### Tarefa 6, referente à Aula 6: sex04dez26 "Hello Triangle"
+### Tarefa 5, referente à Aula 5: sex04dez26 "Hello Triangle"
 
 Objetivos:
 - Mostrar algo na tela
@@ -290,18 +293,17 @@ Objetivos:
 - Organizar prompts LLMs em hierarquia de AGENTS.md
     - Por exemplo, deixar registrados que queremos vulkan 1.4 ou mais recente
 
-6.1) Atualizar repositorio e logar no agente de IA/LLM
-6.2) Objetivo: escrever programa hello-triangle.cpp na pasta vk/basics
-6.2.1) Resultado: renderiza um triangulo na tela com Vulkan
-6.2.2) Resultado: tambem renderizar a primeira letra do seu nome ao lado e
+5.1) Atualizar repositorio e logar no agente de IA/LLM
+5.2) Objetivo: escrever programa hello-triangle.cpp na pasta vk/basics
+5.2.1) Resultado: renderiza um triangulo na tela com Vulkan
+5.2.2) Resultado: tambem renderizar a primeira letra do seu nome ao lado e
 atras do triangulo
-6.2.3) Tornar o triangulo transparente para aparecer a letra toda
+5.2.3) Tornar o triangulo transparente para aparecer a letra toda
     OBS: 
         - Opacidade do triagulo deve ser 97% obtendo-se uma linha tenue da parte
         da letra por tras
         - A letra deve ser rederizada no estilo wireframe e *sem area* (apenas
           vertices e arestas). Sem prenchimento.
-
 
 Teoria
 - Foi passada continuacao da aula de hardware. XXX
@@ -312,7 +314,7 @@ Teoria
 - Dentre outros, hello triangle com vulkan 1.4 e SDL3 ficou aprox 200 linhas,
 mas mais adiante faremos um levantamento.
 
-### Tarefa 7, referente à Aula 7: qua09dez26
+### Tarefa 6, referente à Aula 6: qua09dez26 "hello nurbs e occlusao"
 
 #### Plano
 
